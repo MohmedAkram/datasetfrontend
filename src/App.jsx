@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import axios from "axios";
 
-const API = "https://dataset-backend-nu.vercel.app/";
+const API = "https://dataset-backend-nu.vercel.app";
 
 export default function App() {
   // ================= USERS =================
